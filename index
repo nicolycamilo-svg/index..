@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de Funcionários</title>
+</head>
+<body>
+
+    <h2>Funcionários da Empresa</h2>
+
+    <?php
+    // Array com a lista de funcionários (associativo dentro de indexado)
+    $funcionarios = [
+        ["nome" => "Ana Silva", "cargo" => "Desenvolvedora", "setor" => "TI"],
+        ["nome" => "Carlos Souza", "cargo" => "Analista", "setor" => "Financeiro"],
+        ["nome" => "Beatriz Lima", "cargo" => "Gerente", "setor" => "RH"]
+    ];
+    ?>
+
+    <!-- em lista -->
+    <ul>
+        <?php
+        
+        foreach ($funcionarios as $f) {
+            echo "<li><strong>" . $f["nome"] . "</strong> - " . $f["cargo"] . " (" . $f["setor"] . ")</li>";
+        }
+        ?>
+    </ul>
+
+</body>
+</html> 
+
+
